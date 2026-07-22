@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-line; }
+  body { @apply bg-paper text-ink antialiased; }
+  ::selection { @apply bg-emerald-200; }
+}
+
+@layer components {
+  .button-primary { @apply rounded-lg bg-moss px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-800 disabled:opacity-50; }
+  .button-secondary { @apply rounded-lg border border-line bg-white px-4 py-2.5 text-sm font-semibold shadow-sm transition hover:bg-stone-50; }
+  .field { @apply flex flex-col gap-2 text-sm font-medium; }
+  .field input { @apply rounded-lg border border-line bg-white px-3 py-2.5 font-normal outline-none focus:border-moss; }
+  .card { @apply rounded-xl border border-line bg-white p-5 shadow-card; }
+  .wiki-link { @apply text-emerald-700 underline decoration-emerald-300 underline-offset-2 hover:text-emerald-900; }
+  .wiki-link.missing { @apply text-red-600 decoration-red-300; }
+  .markdown { @apply text-[16px] leading-8 text-stone-800; }
+  .markdown h1 { @apply mb-5 mt-10 border-b border-line pb-2 text-3xl font-bold; }
+  .markdown h2 { @apply mb-4 mt-9 border-b border-line pb-2 text-2xl font-bold; }
+  .markdown h3 { @apply mb-3 mt-7 text-xl font-bold; }
+  .markdown p { @apply my-4; }
+  .markdown ul { @apply my-4 list-disc pl-7; }
+  .markdown ol { @apply my-4 list-decimal pl-7; }
+  .markdown blockquote { @apply my-5 border-l-4 border-emerald-300 bg-emerald-50/60 px-5 py-1 text-stone-600; }
+  .markdown code { @apply rounded bg-stone-100 px-1.5 py-0.5 font-mono text-[.9em]; }
+  .markdown pre { @apply my-5 overflow-x-auto rounded-xl bg-stone-900 p-4 text-stone-100; }
+  .markdown pre code { @apply bg-transparent p-0 text-inherit; }
+  .markdown table { @apply my-6 w-full border-collapse text-sm; }
+  .markdown th { @apply bg-stone-100 px-3 py-2 text-left font-semibold; }
+  .markdown td { @apply border-t border-line px-3 py-2; }
+  .markdown img { @apply my-6 max-h-[36rem] rounded-xl border border-line; }
+  .markdown hr { @apply my-10 border-line; }
+  .markdown input[type="checkbox"] { @apply mr-2; }
+  .markdown ruby { ruby-align: center; }
+  .markdown rt { @apply text-[.55em] font-normal text-stone-500; }
+}
